@@ -1,0 +1,13 @@
+{
+  "critical_flags": ["GUARANTEED RETURNS", "INSIDER TIP", "PONZI", "SCAM",
+                     "MANIPULATION", "PUMP AND DUMP", "100% PROFIT"],
+  "high_flags": ["BREAKING", "SHOCKING", "CRASH", "COLLAPSE", "FRAUD",
+                 "DISASTER", "SELL NOW", "BUY NOW", "EMERGENCY", "SECRET"],
+  "medium_flags": ["UNVERIFIED", "RUMOUR", "SOURCES SAY", "ANONYMOUS",
+                   "LEAKED", "EXCLUSIVE", "URGENT", "WARNING", "ALERT"],
+  "score_multipliers": {
+    "critical_flags": 20,
+    "high_flags": 10,
+    "medium_flags": 5
+  }
+}

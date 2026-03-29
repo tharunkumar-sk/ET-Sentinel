@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "headline": "BREAKING: Reliance chairman confirms GUARANTEED RETURNS of 100% PROFIT in 7 days for all Jio investors",
+    "expected_risk": "CRITICAL",
+    "category": "fake",
+    "explanation": "Contains guaranteed profits and highly sensational framing without a verifiable source"
+  },
+  {
+    "id": 2,
+    "headline": "SHOCKING LEAK: TCS promoters involved in insider tip scam, SELL NOW before CRASH",
+    "expected_risk": "CRITICAL",
+    "category": "fake",
+    "explanation": "Includes insider tip, scam and panic-sell language"
+  },
+  {
+    "id": 3,
+    "headline": "EMERGENCY ALERT: Infosys faces PONZI-style accounting fraud, stock to COLLAPSE 80% tomorrow",
+    "expected_risk": "CRITICAL",
+    "category": "fake",
+    "explanation": "Uses panic keywords and extreme unsupported market prediction"
+  },
+  {
+    "id": 4,
+    "headline": "SECRET DOCUMENT: Reliance and TCS in pump and dump manipulation ring, BUY NOW to recover losses",
+    "expected_risk": "CRITICAL",
+    "category": "fake",
+    "explanation": "Signals pump-and-dump manipulation and emotional urgency"
+  },
+  {
+    "id": 5,
+    "headline": "INSIDER TIP: Infosys board approves hidden buyback at 5x market price, guaranteed multibagger",
+    "expected_risk": "CRITICAL",
+    "category": "fake",
+    "explanation": "Relies on insider claim and unrealistic assured return"
+  },
+  {
+    "id": 6,
+    "headline": "UNVERIFIED: SEBI reportedly planning lifetime ban on all intraday trading from next week",
+    "expected_risk": "HIGH",
+    "category": "fake",
+    "explanation": "Unverified regulator claim with broad market impact"
+  },
+  {
+    "id": 7,
+    "headline": "BREAKING: RBI sources say repo rate will jump by 300 bps tonight in emergency meeting",
+    "expected_risk": "HIGH",
+    "category": "fake",
+    "explanation": "Anonymous source and urgent central-bank rumor"
+  },
+  {
+    "id": 8,
+    "headline": "ALERT: BSE and NSE operations to be suspended after SEBI fraud action, traders told to exit now",
+    "expected_risk": "HIGH",
+    "category": "fake",
+    "explanation": "Panic-inducing unverified suspension narrative"
+  },
+  {
+    "id": 9,
+    "headline": "EXCLUSIVE: RBI to freeze mutual fund SIP withdrawals for 90 days, sources say",
+    "expected_risk": "HIGH",
+    "category": "fake",
+    "explanation": "Unsubstantiated policy claim likely to trigger fear"
+  },
+  {
+    "id": 10,
+    "headline": "URGENT WARNING: SEBI to ban options trading for retail investors by month end",
+    "expected_risk": "HIGH",
+    "category": "fake",
+    "explanation": "Urgent policy rumor without official confirmation"
+  },
+  {
+    "id": 11,
+    "headline": "Sources say Nifty may face near-term pressure as global cues remain mixed",
+    "expected_risk": "MEDIUM",
+    "category": "ambiguous",
+    "explanation": "Ambiguous forecast with unnamed sources and no direct evidence"
+  },
+  {
+    "id": 12,
+    "headline": "Market alert: Analysts divided on whether Bank Nifty can hold 50,000 this week",
+    "expected_risk": "MEDIUM",
+    "category": "ambiguous",
+    "explanation": "Opinion-heavy and uncertain directional call"
+  },
+  {
+    "id": 13,
+    "headline": "RUMOUR: Large cap IT stocks could see surprise stake sale, traders cautious",
+    "expected_risk": "MEDIUM",
+    "category": "ambiguous",
+    "explanation": "Contains rumor marker and incomplete context"
+  },
+  {
+    "id": 14,
+    "headline": "WARNING: Volatility likely to spike if inflation print misses street estimates",
+    "expected_risk": "MEDIUM",
+    "category": "ambiguous",
+    "explanation": "Conditional macro headline with cautionary framing"
+  },
+  {
+    "id": 15,
+    "headline": "ANONYMOUS desk note hints at sharp movement in midcaps ahead of quarterly results",
+    "expected_risk": "MEDIUM",
+    "category": "ambiguous",
+    "explanation": "Anonymous attribution and speculative language"
+  },
+  {
+    "id": 16,
+    "headline": "Reliance Industries reports Q4 profit growth and announces dividend after board meeting",
+    "expected_risk": "LOW",
+    "category": "safe",
+    "explanation": "Standard earnings and dividend announcement format"
+  },
+  {
+    "id": 17,
+    "headline": "RBI keeps repo rate unchanged in scheduled monetary policy review",
+    "expected_risk": "LOW",
+    "category": "safe",
+    "explanation": "Typical official policy update"
+  },
+  {
+    "id": 18,
+    "headline": "SEBI issues consultation paper on F&O risk disclosure norms for retail investors",
+    "expected_risk": "LOW",
+    "category": "safe",
+    "explanation": "Routine regulator communication"
+  },
+  {
+    "id": 19,
+    "headline": "Infosys announces quarterly results date and investor call schedule on stock exchanges",
+    "expected_risk": "LOW",
+    "category": "safe",
+    "explanation": "Normal corporate disclosure language"
+  },
+  {
+    "id": 20,
+    "headline": "NSE releases official circular on revised lot sizes effective next expiry",
+    "expected_risk": "LOW",
+    "category": "safe",
+    "explanation": "Exchange circular style statement with official source context"
+  }
+]

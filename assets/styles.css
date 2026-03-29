@@ -1,0 +1,6 @@
+.risk-critical { background: #7f1d1d; color: white; padding: 8px 16px; border-radius: 6px; font-weight: bold; }
+.risk-high { background: #dc2626; color: white; padding: 8px 16px; border-radius: 6px; font-weight: bold; }
+.risk-medium { background: #d97706; color: white; padding: 8px 16px; border-radius: 6px; font-weight: bold; }
+.risk-low { background: #059669; color: white; padding: 8px 16px; border-radius: 6px; font-weight: bold; }
+.agent-card { background: #1e1245; padding: 16px; border-radius: 8px; border: 1px solid #3b2f6e; margin-bottom: 10px; }
+.metric-box { text-align: center; padding: 12px; background: #160d30; border-radius: 8px; border: 1px solid #7c3aed; }

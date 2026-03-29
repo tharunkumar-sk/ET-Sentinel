@@ -1,0 +1,16 @@
+{
+  "trusted_sources": [
+    {"name": "Economic Times", "domain": "economictimes.com", "weight": 1.0},
+    {"name": "NSE India", "domain": "nseindia.com", "weight": 1.0},
+    {"name": "BSE India", "domain": "bseindia.com", "weight": 1.0},
+    {"name": "SEBI", "domain": "sebi.gov.in", "weight": 1.0},
+    {"name": "RBI", "domain": "rbi.org.in", "weight": 1.0},
+    {"name": "Moneycontrol", "domain": "moneycontrol.com", "weight": 0.85},
+    {"name": "Bloomberg", "domain": "bloomberg.com", "weight": 0.9},
+    {"name": "Reuters", "domain": "reuters.com", "weight": 0.9},
+    {"name": "Mint", "domain": "livemint.com", "weight": 0.85},
+    {"name": "Financial Express", "domain": "financialexpress.com", "weight": 0.8},
+    {"name": "Business Standard", "domain": "business-standard.com", "weight": 0.85},
+    {"name": "CNBC TV18", "domain": "cnbctv18.com", "weight": 0.8}
+  ]
+}
